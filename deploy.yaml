@@ -14,9 +14,10 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: shaikmustafa/dm
+          image: shaikmustafa/mygame
           ports:
           - containerPort: 80
+
 
 
 
