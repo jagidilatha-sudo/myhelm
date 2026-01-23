@@ -1,24 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ngnix-deployment
-  labels:
-    app: nginx
+  name: my-app
 spec:
-  replicas: 3
+  replicas: 4
   selector:
     matchLabels:
-      app: ngnix
+      app: my-app
   template:
     metadata:
       labels:
-        app: nginx
+        app: my-app
     spec:
       containers:
         - name: nginx
           image: shaikmustafa/cycle
           ports:
           - containerPort: 80
+
 
 
 
